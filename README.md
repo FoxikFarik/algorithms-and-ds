@@ -8,3 +8,4 @@
 * [Тема 4. Куча](heap) - [Условия](heap/README.md)
 * [Тема 5. Двоичные деревья поиска](BST) - [Условия](BST/README.md)
 * [Тема 6. Невзвешенные графы, DFS и BFS](unweighted_graphs) - [Условия](unweighted_graphs/README.md)
+* [Тема 7. Взвешенные графы. Алгоритмы Дейкстры и Флойда](weightened_graphs) - [Условия](weightened_graphs/README.md)
